@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canberra Tutoring</title>
+    <style>
+        /* Overall styles */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            color: #333;
+            background-color: #f0f8f5; /* Light green background */
+        }
+
+        /* Header */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+            background-color: #ffffff;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        .logo {
+            color: #4CAF50; /* Green color */
+            font-size: 24px;
+            font-weight: bold;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+        nav ul li a {
+            text-decoration: none;
+            color: #333;
+        }
+        .phone {
+            color: #333;
+        }
+        .book-now {
+            background-color: #4CAF50; /* Green button */
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* Hero section */
+        .hero {
+            text-align: center;
+            padding: 50px 20px;
+            background-color: #e8f5e9; /* Light green */
+        }
+        .hero .trusted {
+            color: #4CAF50;
+            font-size: 18px;
+        }
+        .hero h1 {
+            font-size: 48px;
+            color: #333;
+        }
+        .hero p {
+            font-size: 20px;
+            color: #666;
+        }
+        .hero .buttons {
+            margin: 20px 0;
+        }
+        .hero .book-free {
+            background-color: #4CAF50;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 5px;
+            margin-right: 10px;
+        }
+        .hero .call-now {
+            background-color: transparent;
+            color: #4CAF50;
+            border: 1px solid #4CAF50;
+            padding: 15px 30px;
+            border-radius: 5px;
+        }
+        .hero .stats {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            margin-top: 30px;
+        }
+        .hero .stats div {
+            text-align: center;
+        }
+        .hero .stats h2 {
+            font-size: 36px;
+            color: #4CAF50;
+        }
+        .hero .stats p {
+            font-size: 16px;
+            color: #666;
+        }
+
+        /* Pricing section */
+        .pricing {
+            text-align: center;
+            padding: 50px 20px;
+            background-color: #ffffff;
+        }
+        .pricing .offer {
+            background-color: #e8f5e9;
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .pricing h3 {
+            color: #333;
+        }
+        .pricing .price {
+            font-size: 36px;
+            color: #4CAF50;
+        }
+        .pricing ul {
+            list-style: none;
+            padding: 0;
+        }
+        .pricing ul li {
+            margin: 10px 0;
+            color: #666;
+        }
+        .pricing .claim {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+        }
+
+        /* How it works */
+        .how-it-works {
+            text-align: center;
+            padding: 50px 20px;
+            background-color: #e8f5e9;
+        }
+        .how-it-works h2 {
+            color: #333;
+        }
+        .steps {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            margin-top: 30px;
+        }
+        .step {
+            text-align: center;
+        }
+        .step .circle {
+            background-color: #4CAF50;
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 10px;
+            font-size: 24px;
+        }
+        .step h3 {
+            color: #333;
+        }
+        .step p {
+            color: #666;
+        }
+
+        /* Skills ladder */
+        .skills-ladder {
+            padding: 50px 20px;
+            background-color: #ffffff;
+            text-align: center;
+        }
+        .skills-ladder h2 {
+            color: #333;
+        }
+        .skills-ladder ul {
+            list-style: none;
+            padding: 0;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .skills-ladder li {
+            display: flex;
+            align-items: center;
+            margin: 10px 0;
+            color: #666;
+        }
+        .checkmark {
+            color: #4CAF50;
+            font-size: 24px;
+            margin-right: 10px;
+        }
+
+        /* What you get */
+        .what-you-get {
+            padding: 50px 20px;
+            background-color: #e8f5e9;
+            text-align: center;
+        }
+        .what-you-get h2 {
+            color: #333;
+        }
+        .what-you-get p {
+            color: #666;
+        }
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+        .card {
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 10px;
+            width: 200px;
+            text-align: center;
+        }
+        .card .icon {
+            font-size: 40px;
+            color: #4CAF50;
+            margin-bottom: 10px;
+        }
+        .card h3 {
+            color: #333;
+        }
+        .card p {
+            color: #666;
+            font-size: 14px;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            padding: 50px 20px;
+            background-color: #ffffff;
+            text-align: center;
+        }
+        .testimonials h2 {
+            color: #333;
+        }
+        .testimonials .rating {
+            color: #666;
+        }
+        .quotes {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+        .quote {
+            background-color: #e8f5e9;
+            padding: 20px;
+            border-radius: 10px;
+            width: 250px;
+            text-align: left;
+        }
+        .quote p {
+            color: #333;
+            font-style: italic;
+        }
+        .quote .author {
+            color: #666;
+            margin-top: 10px;
+        }
+
+        /* FAQ */
+        .faq {
+            padding: 50px 20px;
+            background-color: #e8f5e9;
+            text-align: center;
+        }
+        .faq h2 {
+            color: #333;
+        }
+        .faq .accordion {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .faq .item {
+            background-color: #ffffff;
+            margin: 10px 0;
+            padding: 15px;
+            border-radius: 5px;
+            text-align: left;
+            cursor: pointer;
+        }
+        .faq .question {
+            color: #333;
+            font-weight: bold;
+        }
+        .faq .answer {
+            color: #666;
+            display: none; /* Hidden by default, use JS to toggle */
+        }
+
+        /* Book assessment */
+        .book-assessment {
+            padding: 50px 20px;
+            background-color: #ffffff;
+            text-align: center;
+        }
+        .book-assessment h2 {
+            color: #333;
+        }
+        .book-assessment p {
+            color: #666;
+        }
+        .form {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .form input, .form textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #e0e0e0;
+            border-radius: 5px;
+        }
+        .form button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 15px;
+            border: none;
+            border-radius: 5px;
+            width: 100%;
+            cursor: pointer;
+        }
+
+        /* CTA */
+        .cta {
+            text-align: center;
+            padding: 50px 20px;
+            background: linear-gradient(to bottom, #4CAF50, #2196F3); /* Green to blue gradient */
+            color: white;
+        }
+        .cta h2 {
+            font-size: 36px;
+        }
+        .cta p {
+            font-size: 20px;
+        }
+        .cta button {
+            background-color: white;
+            color: #4CAF50;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+
+        /* Footer */
+        footer {
+            padding: 20px;
+            background-color: #122;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+        footer .section {
+            width: 30%;
+        }
+        footer a {
+            color: white;
+            text-decoration: none;
+        }
+        footer .terms {
+            font-size: 12px;
+            color: #ccc;
+            text-align: center;
+            width: 100%;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">Canberra Tutoring</div>
+        <nav>
+            <ul>
+                <li><a href="#">Primary</a></li>
+                <li><a href="#">High School</a></li>
+                <li><a href="#">College</a></li>
+            </ul>
+        </nav>
+        <div class="phone">04 4125 678</div>
+        <button class="book-now">Book Now</button>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <!-- Icon: Star icon -->
+        <div class="trusted">★ Trusted by 500+ Canberra families</div>
+        <h1>Watch Your Child Fall in Love with Maths</h1>
+        <p>Build rock-solid foundations, real confidence, and true understanding. Personalised 1-on-1 tutoring designed for Canberra students.</p>
+        <div class="buttons">
+            <button class="book-free">Book Free Assessment</button>
+            <button class="call-now">Call Now</button>
+        </div>
+        <p>Free assessment. No lock-in contracts. Trusted by 500+ families.</p>
+        <div class="stats">
+            <div>
+                <h2>500+</h2>
+                <p>Students helped</p>
+            </div>
+            <div>
+                <h2>4.9</h2>
+                <p>Parent rating</p>
+            </div>
+            <div>
+                <h2>12+</h2>
+                <p>Years experience</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing">
+        <div class="offer">
+            <!-- Icon: Limited offer badge -->
+            <div class="limited">🟡 Limited Offer</div>
+            <h3>Your Package</h3>
+            <div class="price">$55 <span>/lesson</span></div>
+            <p>Buy 11 lessons for $605</p>
+            <p>Free assessment included</p>
+            <p>Optional written report +$55</p>
+            <ul>
+                <li>What's included:</li>
+                <li>11 x weekly lessons</li>
+                <li>Individual Learning Plan (ILP)</li>
+                <li>Matched with expert tutor</li>
+                <li>Weekly progress notes</li>
+                <li>Flexible scheduling</li>
+            </ul>
+            <button class="claim">Claim This Offer →</button>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <h2>How It Works</h2>
+        <p>Three simple steps to academic confidence</p>
+        <div class="steps">
+            <div class="step">
+                <div class="circle">1</div>
+                <h3>Free Assessment</h3>
+                <p>We identify strengths, gaps, and weaknesses to create a personalised plan.</p>
+            </div>
+            <div class="step">
+                <div class="circle">2</div>
+                <h3>Matched Tutor</h3>
+                <p>Get paired with an expert who fits your child's needs and personality.</p>
+            </div>
+            <div class="step">
+                <div class="circle">3</div>
+                <h3>Weekly Progress</h3>
+                <p>Regular lessons, detailed notes, and visible improvement week after week.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Maths Skills Ladder -->
+    <section class="skills-ladder">
+        <h2>Maths Skills Ladder</h2>
+        <p>Building strong foundations, step by step</p>
+        <ul>
+            <li><span class="checkmark">✔</span> Number Sense: Counting, place value, numerals</li> <!-- Icon: Green checkmark -->
+            <li><span class="checkmark">✔</span> Operations: Addition, subtraction, multiplication, division</li> <!-- Icon: Green checkmark -->
+            <li><span class="checkmark">✔</span> Fractions & Decimals: Understanding, comparing, converting</li> <!-- Icon: Green checkmark -->
+            <li><span class="checkmark">✔</span> Measurement: Length, time, money, area basics</li> <!-- Icon: Green checkmark -->
+            <li><span class="checkmark">✔</span> Problem Solving: Word problems and logical thinking</li> <!-- Icon: Green checkmark -->
+        </ul>
+    </section>
+
+    <!-- What You Get -->
+    <section class="what-you-get">
+        <h2>What You Get</h2>
+        <p>Everything you need for real, lasting improvement</p>
+        <div class="cards">
+            <div class="card">
+                <!-- Icon: Plan icon -->
+                <div class="icon">📊</div>
+                <h3>Custom Learning Plan</h3>
+                <p>Tailored roadmap from assessment to sense through complex problem-solving.</p>
+            </div>
+            <div class="card">
+                <!-- Icon: Tutor icon -->
+                <div class="icon">👨‍🏫</div>
+                <h3>Expert Tutor Match</h3>
+                <p>Paired with a maths specialist who makes concepts click.</p>
+            </div>
+            <div class="card">
+                <!-- Icon: Notes icon -->
+                <div class="icon">📝</div>
+                <h3>Lesson Notes</h3>
+                <p>Clear summaries after every session so you see what was covered.</p>
+            </div>
+            <div class="card">
+                <!-- Icon: Progress icon -->
+                <div class="icon">📈</div>
+                <h3>Progress Tracking</h3>
+                <p>Visual skill progression from exams ready.</p>
+            </div>
+            <div class="card">
+                <!-- Icon: Schedule icon -->
+                <div class="icon">🕒</div>
+                <h3>Flexible Scheduling</h3>
+                <p>Book lessons that fit your family's routine.</p>
+            </div>
+            <div class="card">
+                <!-- Icon: Updates icon -->
+                <div class="icon">📧</div>
+                <h3>Parent Updates</h3>
+                <p>Regular check-ins so you're always in the loop.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <h2>Canberra Parents Love the Results</h2>
+        <p>4.9 average rating from 200+ reviews</p>
+        <div class="quotes">
+            <div class="quote">
+                <p>"A fantastic word. My daughter was dreading maths homework to actually enjoying it. Her confidence has skyrocketed and her grades have that."</p>
+                <div class="author">Sarah M. Parent of Year 4 student</div>
+            </div>
+            <div class="quote">
+                <p>"The assessment eye-opening. Within weeks, my son was tackling problems he would have given up on before."</p>
+                <div class="author">David L. Parent of Year 6 student</div>
+            </div>
+            <div class="quote">
+                <p>"Patient, professional, and genuinely cares. The weekly keeps us informed and involved in the learning process."</p>
+                <div class="author">Michelle T. Parent of Year 3 student</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq">
+        <h2>Frequently Asked Questions</h2>
+        <p>Everything you need to know</p>
+        <div class="accordion">
+            <div class="item">
+                <div class="question">What age groups do you tutor for primary maths?</div>
+                <div class="answer">We tutor students from Kindergarten through Year 6. Our approach is tailored to each developmental stage, from hands-on learning for younger children to more structured problem-solving for upper primary.</div>
+            </div>
+            <div class="item">
+                <div class="question">My child says they hate maths—can you help?</div>
+                <div class="answer">How do you identify gaps in my child's knowledge?</div>
+            </div>
+            <div class="item">
+                <div class="question">What happens in a typical lesson?</div>
+                <div class="answer">...</div>
+            </div>
+            <div class="item">
+                <div class="question">Can tutoring help with homework and school tests?</div>
+                <div class="answer">...</div>
+            </div>
+            <div class="item">
+                <div class="question">How long until I see results?</div>
+                <div class="answer">...</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Book Free Assessment -->
+    <section class="book-assessment">
+        <h2>Book Your Free Assessment</h2>
+        <p>See exactly where your child is at — and what they need to thrive</p>
+        <form class="form">
+            <input type="text" placeholder="Your Name *" required>
+            <input type="email" placeholder="Email *" required>
+            <input type="tel" placeholder="Phone *" required>
+            <input type="text" placeholder="Student's Name *" required>
+            <input type="text" placeholder="Year Level *" required>
+            <input type="text" placeholder="Select year level know? (optional)">
+            <textarea placeholder="Tell us about your child's goals or challenges..."></textarea>
+            <button type="submit">Book Free Assessment →</button>
+            <p>By submitting, you agree to be contacted about tutoring services.</p>
+        </form>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <h2>Give Your Child the Gift of Confidence</h2>
+        <p>The right support makes all the difference. Start with a free, no-obligation assessment.</p>
+        <button>Book Free Assessment +</button>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="section">
+            <h3>Canberra Tutoring</h3>
+            <p>Helping Canberra kids build rock-solid maths foundations since 2012.</p>
+            <p>ACN 123 456 789</p>
+        </div>
+        <div class="section">
+            <h3>Contact Us</h3>
+            <p>04 4125 678</p>
+            <p>hello@canberratutoring.com.au</p>
+            <p>Serving all Canberra suburbs</p>
+        </div>
+        <div class="section">
+            <h3>Quick Links</h3>
+            <a href="#">Book Now</a><br>
+            <a href="#">Primary Tutoring</a><br>
+            <a href="#">High School Tutoring</a><br>
+            <a href="#">College Tutoring</a>
+        </div>
+        <div class="terms">
+            Terms & Conditions | Lesson rates are for one school term and must be used within 14 weeks of purchase. Unused lessons are not refundable. Prices subject to change, quoted price valid at time of booking. Assessment is not a contract.
+            <br>ADN 123 456 789 | © 2026 Canberra Tutoring. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- JavaScript for accordion toggle (optional, but to make it functional) -->
+    <script>
+        const items = document.querySelectorAll('.faq .item');
+        items.forEach(item => {
+            item.addEventListener('click', () => {
+                const answer = item.querySelector('.answer');
+                answer.style.display = answer.style.display === 'block' ? 'none' : 'block';
+            });
+        });
+    </script>
+</body>
+</html>
